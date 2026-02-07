@@ -1,0 +1,34 @@
+{
+  "productos": [
+    {
+      "nombre": "vendedor",
+      "precio": 50000,
+      "descripcion": "egbr",
+      "id": "4f33"
+    },
+    {
+      "nombre": "administrador",
+      "precio": 100,
+      "descripcion": "kikki",
+      "id": "4e1e"
+    },
+    {
+      "id": "f8d5",
+      "nombre": "thbty",
+      "precio": 4000,
+      "descripcion": "kikkik"
+    },
+    {
+      "id": "e62d",
+      "nombre": "diseñador",
+      "precio": 1000000,
+      "descripcion": "jjsjjs"
+    },
+    {
+      "id": "da1a",
+      "nombre": "sales",
+      "precio": 2000000,
+      "descripcion": "frfr"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+.container {
+   background: rgb(231, 231, 231);
+    width: 300px;
+    margin:auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px black;
+    margin-top: 200px;
+    transition: box-shadow 0.3s ease ;
+}
+.container:hover{
+    box-shadow:0 0 15px blue;
+}
+.nav {
+    font-size: 40px;
+    display: flex;
+    justify-content: space-around;
+    background: gray;
+}
